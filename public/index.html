@@ -3,7 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trail Map Portfolio</title>
+<title>Shivani Mayekar</title>
+<meta name="description" content="Shivani Mayekar, product engineer working across quantum computing, software engineering, HCI and education. Projects, research, teaching, paintings and contact.">
+<meta property="og:title" content="Shivani Mayekar">
+<meta property="og:description" content="Shivani Mayekar, product engineer working across quantum computing, software engineering, HCI and education. Projects, research, teaching, paintings and contact.">
+<meta property="og:url" content="https://shivanimayekar.me/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shivanimayekar.me/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
@@ -196,20 +202,14 @@ footer{padding:28px max(5vw,16px);color:var(--muted);font-size:0.875rem;border-t
 .phead svg{opacity:.5}
 }
 
-.cat{cursor:pointer}.cat:focus,.spot:focus{outline:none}
+.cat{cursor:pointer}.cat:focus{outline:none}
 .cat:focus-visible #catBody{filter:drop-shadow(0 0 2px #013b84) drop-shadow(0 0 2px #013b84)}
-.spot{cursor:pointer}.spot:focus-visible rect{stroke:#013b84;stroke-width:3;stroke-dasharray:6 4}
 #catNote.rise{animation:rise 1.2s ease-out}
 @keyframes rise{from{transform:translateY(0);opacity:1}to{transform:translateY(-26px);opacity:0}}
 .cat.hop #catBody{animation:hop .45s ease-out 2}
 @keyframes hop{50%{transform:translateY(-14px)}}
-.hunt{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:700;font-size:.9375rem;color:#2c3a57;flex-wrap:wrap;justify-content:center}
-.hunt button{border:2px solid #013b84;background:#fff;color:#013b84;border-radius:999px;min-height:36px;padding:0 12px;font-weight:700;font-size:.875rem}
-.giftdlg{position:fixed;inset:0;z-index:55;background:rgba(15,26,51,.55);display:grid;place-items:center;padding:16px}
-.gin{background:#fff;border-radius:18px;padding:18px;width:min(520px,100%);max-height:calc(100vh - 32px);overflow:auto;text-align:center;color:#0f1a33}
-.gin img{display:block;margin:0 auto;max-width:100%;max-height:55vh;border-radius:8px}
-.gin h2{font-size:1.5rem;margin:14px 0 4px}.gin h2:focus{outline:none}.gin p{margin:0 0 14px;color:#55607a}
-.gall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.gall img{width:100%;aspect-ratio:1;object-fit:cover}
+.catbar{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:700;font-size:.9375rem;color:#2c3a57;flex-wrap:wrap;justify-content:center}
+.catbar button{border:2px solid #013b84;background:#fff;color:#013b84;border-radius:999px;min-height:36px;padding:0 12px;font-weight:700;font-size:.875rem}
 @media(prefers-reduced-motion:reduce){#catNote.rise,.cat.hop #catBody{animation:none}}
 
 .pcat{position:fixed;right:max(2vw,12px);bottom:14px;z-index:40;width:96px;height:72px;padding:0;border:0;background:none;cursor:pointer}
@@ -494,39 +494,25 @@ const MEOW_SRC='';
 const PX={O:'#e8893a',D:'#b45a1b',W:'#fff4e6',K:'#2a1a12',P:'#f29a9a'};
 const SPR={"windup":["................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................",".......................K.KK.....",".K....................KOKOOK....","KOKK.....KKKKKKKKKKKKKOOOOOK....",".KOOKKKKKOOOOOOOOOOOOOOOOOOK....","..KOOOOOOODOODOODOODOOOOOOKOK...","...KKOOOOOOOOOOOOOOOOOOOOOPK....",".....KOOOOOOOOOOOOOOOOOOOOOK....","......KOOOOOOOOOOOOOOOOOKKK.....",".......KKKKOOOKKKKKKOOOK........","...........KKK......KKK........."],"push":["................................","................................","................................","................................","................................","................................",".......................K..K.....","......................KOKKOK....","......................KOOOOK....",".....................KOOOOOK....",".....................KOOOOKOK...","..............KKKKKKKKOOOOOOK...","..........KKKKOOOOOOOOOOOOOPK...","........KKOOOOOODOODOOOOOOOK....",".KKKKK.KOOOOODOOOOOOOOOKKKK.....","KOOOOOKOOODOOOOOOOOOOOK...K.....",".KKKKOOOOOOOOOOOOOOOOOOKKKOK....",".....KOOOOOOOOOOOOOOOOOOOOOK....","......KOOOOOOOOOKKKKOKKOOOK.....",".......KKOOOOKKK...KOOKKKK......","........KOOOOK.....KOOK.........",".......KOOOOOK.....KOOK.........","........KOKOK.......KK..........",".........K.K...................."],"release":["................................","................................","................................","................................",".........................K..K...","........................KOKKOK..","........................KOOOOK..",".......................KOOOOOOK.","..................KKKKKKOOOOKOK.","..............KKKKOOOOOOOOOOOPK.","...........KKKOOOOOODOOOOOOOOK..",".........KKOOOOOODOOOOOOOKKOK...","........KOOOODOOOOOOOOOOOOOOOK..","......KKOODOOOOOOOOOOOOOOOOOK...",".....KOOOOOOOOOOOOOOKKKKOOOOK...","....KOOOOOOOOOOOOKKK....KKKK....",".KKKOOOOOOOOOOKKK...............","KOOOOOOOOKKKKK..................",".KKOOOOOK.......................",".KOOOOOK........................",".KOOOOK.........................","..KOOK..........................","...KK...........................","................................"],"arch":["................................","......K.........................",".....KOK........................",".....KOOK.......................",".....KOOK.......................","......KOK.......................","......KOK...KKKKK...............",".......KOKKKOOOOOKKK............",".......KOOOOOOOOOOOOKK..K.......","........KOOOODODOOOOOOKKOK......","........KOOOOOOOOODODOOOOOK.....","........KOOOOOOOOOOOOOOOOOK.....",".........KOOOOOOOOOOOOOOOKOK....","..........KOOOOOOOOOOOOOOOPK....","..........KOOOOOOOOOOOOOOOK.....","..........KOOOOOOOOOOOOOOK......","...........KOOOKKKKKOOOKK.......","...........KOOOOK..KOOOOK.......","..........KOOOOK....KOOOK.......","...........KKOOK....KOOOOK......",".............KK.....KOOOOK......",".....................KKKK.......","................................","................................"],"land":["................................","................................","......K.........................",".....KOK........................","....KOOK........................","....KOOK........................","....KOK.........................","....KOK.................K.......","....KOOK.............KKKOK......",".....KOK............KOOOOOK.....",".....KOOKKKKKKKKKK..KOOOOOK.....",".....KOOOOOOOOOOOOKKOOOOOOK.....","......KOOOODOODOOOOOOOOOOKOK....","......KOOOOOOOOOODOOOOOOOPK.....",".......KOOOOOOOOOOOODOOOOK......",".......KOOOOOOOOOOOOOOOKK.......","......KOOKOOOOOOOOOOOOOK........","......KOOKKOOOOOOOOOOOK.........","......KOOKKOOKKKKKKOOOOK........","......KOOKKOOK.....KOOOK........",".......KOOKOOK.....KOOOOK.......",".......KOOKOOK.....KOOOOK.......","........KOKOK.......KOKOK.......",".........K.K.........K.K........"],"sit":["................................","................................","................................","................................","................................","....................K...........",".................KKKOK..........","................KOOOOK..........","...............KOOOOOK..........","...............KOOOOOOK.........","..............KOOOOOKOK.........","..............KKOOOOOPK.........",".............KOOOOOOOOK.........","............KOOOOOOOKK..........","...........KOODOOOOOK...........","...........KOOODODDOK...........",".......K..KOOOOOOOOOK...........","......KOK.KOOOOOOOOOK...........",".....KOOK.KOOOOOOOOOK...........",".....KOOK.KOOOOOOOOOK...........","......KOK.KKOOOOOOOK............","......KOOKOOOOOOOOOK............",".......KOOOOKKOOOOOK............","........KKKK..KKKKK............."],"happy":["................................","................................","................................","................................","................................","....................K...........",".................KKKOK..........","................KOOOOK..........","...............KOOOOOK..........","...............KOOOOOOK.........","..............KOOOODDOK.........","..............KKOOOOOPK.........",".............KOOOOOOOOK.........","............KOOOOOOOKK..........","...........KOODOOOOOK...........","...........KOOODODDOK...........",".......K..KOOOOOOOOOK...........","......KOK.KOOOOOOOOOK...........",".....KOOK.KOOOOOOOOOK...........",".....KOOK.KOOOOOOOOOK...........","......KOK.KKOOOOOOOK............","......KOOKOOOOOOOOOK............",".......KOOOOKKOOOOOK............","........KKKK..KKKKK............."],"sleep":["................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","................................","...................KK.K.........","...........KKKKKKKKOOKOK........",".........KKOOOOOOOOOOOOOK.......","........KOOOOOOOOOOOOOOOK.......",".......KOOODOODODOODODDOK.......","......KOOOOOOOOOOOOOOOOPK.......",".......KOOOOOOOOOOOOOOOK........","........KKOOOOOOOOOOKKK.........","..........KKKKKKKKKK............"],"walk1":["................................","................................","................................","................................","................................","................................","................................","....KK..................K.......","...KOOK..............KKKOK......","...KOOK.............KOOOOK......","...KOOK.............KOOOOOK.....","....KOK.....KKKKK..KOOOOOOK.....","....KOOK.KKKOOOOOKKKOOOOKOK.....",".....KOOKOOOOOOOOOOOOOOOOPK.....","......KOOOODODOODOODOOOOOK......","......KOOOOOOOOOOOOOOOKKK.......",".......KOOOOOOOOOOOOOOK.........","........KOOOOOOOOOOOOK..........",".......KOOKOOOOOOOOOOK..........",".......KOOKOOKKKKOOKOOK.........",".......KOOKOOK..KOOKOOK.........",".......KOKKOOK..KOOKKOK.........",".......KOK.KOK..KOOKKOK.........","........K...K....KK..K.........."],"walk2":["................................","................................","................................","................................","................................","................................","................................","....KK..................K.......","...KOOK..............KKKOK......","...KOOK.............KOOOOK......","...KOOK.............KOOOOOK.....","....KOK.....KKKKK..KOOOOOOK.....","....KOOK.KKKOOOOOKKKOOOOKOK.....",".....KOOKOOOOOOOOOOOOOOOOPK.....","......KOOOODODOODOODOOOOOK......","......KOOOOOOOOOOOOOOOKKK.......",".......KOOOOOOOOOOOOOOK.........","........KOOOOOOOOOOOOK..........","........KOOOKOOOOKOOOK..........",".........KOOKKKKK.KOK...........","........KOOOK....KOOOK..........","........KOOOK....KOOOK..........","........KOOOK....KOOOK..........",".........KKK......KKK..........."],"tap":["................................","................................","................................","................................","................................","................................","................................","....KK..................K.......","...KOOK..............KKKOK......","...KOOK.............KOOOOK......","...KOOK.............KOOOOOK.....","....KOK.....KKKKK..KOOOOOOK.....","....KOOK.KKKOOOOOKKKOOOOKOK.....",".....KOOKOOOOOOOOOOOOOOOOPK.....","......KOOOODODOODOODOOOOOK......","......KOOOOOOOOOOOOOOOKKK.......",".......KOOOOOOOOOOOOOOKOOK......","........KOOOOOOOOOOOOOOOK.......","........KOOOOOOOOKOOKKKK........","........KOOOKKKKKKOOK...........","........KOKOOK...KOOK...........","........KOKOOK...KOOK...........","........KOKOOK...KOOK...........",".........K.KK.....KK............"],"front":["................................","................................","................................","................................","................................","...........K........K...........","..........KOK......KOK..........","..........KPOKKKKKKOPK..........","..........KOOODOODOOOK..........","..........KOOOODDOOOOK..........","..........KOKOOOOOOKOK..........","..........KOKOOOOOOKOK..........","..........KWOOOPPOOOWK..........","...........KWOWWWWOWK...........","............KOWWWWOK............","...........KOOWWWWOOK...........","..........KOOOWWWWOOOK...K......","..........KOOOOWWOOOOK..KDK.....",".........KODOOOWWOOODOK..KOK....",".........KODOOODDOOODOK..KOK....",".........KODOOODDOOODOK..KOK....",".........KODOOODDOOODOKKKKOK....",".........KODWWWDDWWWDOKOOOK.....","..........KKKKKKKKKKKK.KKK......"],"frontclosed":["................................","................................","................................","................................","................................","...........K........K...........","..........KOK......KOK..........","..........KPOKKKKKKOPK..........","..........KOOODOODOOOK..........","..........KOOOODDOOOOK..........","..........KOKOOOOOOKOK..........","..........KKOKOOOOKOKK..........","..........KWOOOPPOOOWK..........","...........KWOWWWWOWK...........","............KOWWWWOK............","...........KOOWWWWOOK...........","..........KOOOWWWWOOOK...K......","..........KOOOOWWOOOOK..KDK.....",".........KODOOOWWOOODOK..KOK....",".........KODOOODDOOODOK..KOK....",".........KODOOODDOOODOK..KOK....",".........KODOOODDOOODOKKKKOK....",".........KODWWWDDWWWDOKOOOK.....","..........KKKKKKKKKKKK.KKK......"],"look":["................................","................................","................................","................................","..................K......K......",".................KOK....KOK.....",".................KPOKKKKOPK.....","....KK...........KOOODDOOOK.....","...KOOK..........KOOOOOOOOK.....","...KOOK..........KOKOOOOKOK.....","...KOOK..........KOKOOOOKOK.....","....KOK..........KWOOPPOOWK.....","....KOOK.KKKKKKKKKOWWWWWWOK.....",".....KOOKOOOOOOOOOOOWWWWOOK.....","......KOOOODODOODOODOWWOOOK.....","......KOOOOOOOOOOOOOOWOOOK......","......KOOOOOOOOOOOOOOOOOK.......",".......KOOOOOOOOOOOOOOK.........","........KOOOOOOOOOOOOK..........","........KOOOKKKKKKOOOK..........","........KOOOK....KOOOK..........","........KOKOK...KOOOOK..........","........KOKOK....KOKOK..........",".........K.K......K.K..........."],"turn34":["................................","................................","................................","................................","..............K......K..........",".............KOK....KOK.........",".............KPOKKKKOPK.........",".............KOOODDOOOK.........",".............KOOOOOOOOK.........",".............KOKOOOOKOK.........",".............KOKOOOOKOK.........",".............KWOOPPOOWK.........",".............KOWWWWWWOK.........",".............KOOWWWWOOK.........","............KOOOOWWOOOK.........","...........KOODODODODOK.........","........K..KOOOOOOOOOK..........",".......KOKKOOOOOOOOOOOK.........",".......KOKKOOOOOOOOOOOK.........","......KOOK.KOOOOOOOOOK..........",".......KOK.KOOOOOOOOOK..........",".......KOOKKKOOOOOOOOK..........","........KOOOKKOOOOOKOK..........",".........KKK..KKKKK.K..........."]};
 const draw=m=>m.map((r,y)=>[...r].map((c,x)=>PX[c]?`<rect x="${x*3}" y="${y*3}" width="3.15" height="3.15" fill="${PX[c]}"/>`:'').join('')).join('');
-const ART_ALL=[['panda','A pastel-coloured panda on pink'],['betta','A blue and purple betta fish'],['dog','A dog walking through shallow water at dusk']];
-const SPOTS=[
-{id:'x',stand:610,face:-1,label:null},
-{id:'rock',stand:536,face:-1,label:'Look behind the rock',hit:[440,410,104,60],art:0},
-{id:'bush',stand:553,face:1,label:'Look in the big bush',hit:[612,438,104,60],art:1},
-{id:'shrub',stand:700,face:1,label:'Look in the small bush',hit:[700,400,70,56],art:2}];
 const HOME=8,Y=428,SPEED=90;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const scene=document.querySelector('#scene');
 scene.removeAttribute('aria-label');scene.setAttribute('role','group');scene.setAttribute('aria-label','Two hikers on a mountain trail, a trail map sign, and a cat');
 const NS='http://www.w3.org/2000/svg';
 const layer=document.createElementNS(NS,'g');
-layer.innerHTML=SPOTS.filter(s=>s.hit).map(s=>`<g class="spot" data-spot="${s.id}" role="button" tabindex="0" aria-label="${s.label}"><rect x="${s.hit[0]}" y="${s.hit[1]}" width="${s.hit[2]}" height="${s.hit[3]}" rx="14" fill="transparent"/></g>`).join('')
-+`<g class="paw" id="paw" opacity="0"><circle cx="0" cy="0" r="7" fill="#b45a1b"/><circle cx="-9" cy="-9" r="3.5" fill="#b45a1b"/><circle cx="0" cy="-12" r="3.5" fill="#b45a1b"/><circle cx="9" cy="-9" r="3.5" fill="#b45a1b"/></g>`
-+`<g id="cat" class="cat" role="button" tabindex="0" aria-label="Cat" transform="translate(${HOME} ${Y})"><g id="catFlip"><g id="catBody"></g></g><text id="catNote" x="64" y="10" font-size="22" fill="#b45a1b" opacity="0">♪</text></g>`;
+layer.innerHTML=`<g id="cat" class="cat" role="button" tabindex="0" aria-label="Cat" transform="translate(${HOME} ${Y})"><g id="catFlip"><g id="catBody"></g></g><text id="catNote" x="64" y="10" font-size="22" fill="#b45a1b" opacity="0">♪</text></g>`;
 scene.appendChild(layer);
-if(scene.getAttribute('aria-hidden')==='true')layer.querySelectorAll('.spot,.cat').forEach(e=>e.setAttribute('tabindex','-1'));
-const cat=layer.querySelector('#cat'),flip=layer.querySelector('#catFlip'),body=layer.querySelector('#catBody'),note=layer.querySelector('#catNote'),paw=layer.querySelector('#paw');
-const st={x:HOME,face:1,pose:'sleep',mode:'sleep',elapsed:0,last:Date.now(),nudges:0,nextNudge:6,anim:0,sound:false,ctx:null};
-let found=new Set();try{found=new Set(JSON.parse(localStorage.getItem('treasures')||'[]'))}catch(e){}
+if(scene.getAttribute('aria-hidden')==='true')layer.querySelectorAll('.cat').forEach(e=>e.setAttribute('tabindex','-1'));
+const cat=layer.querySelector('#cat'),flip=layer.querySelector('#catFlip'),body=layer.querySelector('#catBody'),note=layer.querySelector('#catNote');
+const st={x:HOME,face:1,pose:'sleep',mode:'sleep',elapsed:0,last:Date.now(),wake:6,anim:0,sound:false,ctx:null};
 let napping=false;try{napping=localStorage.getItem('catNap')==='1'}catch(e){}
 const pose=p=>{if(st.pose===p)return;st.pose=p;body.innerHTML=draw(SPR[p])};
 const place=()=>{cat.setAttribute('transform',`translate(${st.x} ${Y})`);flip.setAttribute('transform',st.face<0?'translate(96 0) scale(-1 1)':'')};
 pose('sit');pose('sleep');place();
-const hunt=document.createElement('div');hunt.className='hunt';hunt.id='hunt';hunt.hidden=true;
-hunt.innerHTML='<span id="huntCount"></span><button class="ghost" id="napBtn" aria-pressed="false">Let the cat nap</button>';
+const hunt=document.createElement('div');hunt.className='catbar';hunt.id='catbar';hunt.hidden=true;
+hunt.innerHTML='<button class="ghost" id="napBtn" aria-pressed="false">Let the cat nap</button>';
 document.querySelector('#startbar').appendChild(hunt);
-const gift=document.createElement('div');gift.className='giftdlg';gift.id='giftDlg';gift.hidden=true;gift.setAttribute('role','dialog');gift.setAttribute('aria-modal','true');gift.setAttribute('aria-labelledby','giftT');
-gift.innerHTML='<div class="gin"><div id="giftArt"></div><h2 id="giftT" tabindex="-1"></h2><p id="giftP"></p><button class="btn p" id="giftClose">Keep exploring</button></div>';
-document.body.appendChild(gift);
-const TOTAL=SPOTS.length;
-const save=()=>{try{localStorage.setItem('treasures',JSON.stringify([...found]))}catch(e){}};
-const count=()=>{document.querySelector('#huntCount').textContent='Treasures found: '+found.size+' of '+TOTAL;if(found.size||st.mode!=='sleep')hunt.hidden=false};
+const count=()=>{if(napping||st.mode!=='sleep')hunt.hidden=false};
 const napBtn=hunt.querySelector('#napBtn');
 const setNap=v=>{napping=v;napBtn.setAttribute('aria-pressed',v);napBtn.textContent=v?'Wake the cat':'Let the cat nap';try{localStorage.setItem('catNap',v?'1':'0')}catch(e){}if(v)goHome(true)};
 napBtn.addEventListener('click',()=>setNap(!napping));
@@ -541,38 +527,15 @@ st.face=tx>=st.x?1:-1;let t0=performance.now(),x0=st.x,dist=Math.abs(tx-x0),dur=
 const step=now=>{const k=Math.min(1,(now-t0)/Math.max(dur,1));st.x=x0+(tx-x0)*k;fr=Math.floor((now-t0)/160)%2;pose(fr?'walk2':'walk1');place();if(k<1)st.anim=requestAnimationFrame(step);else{pose('sit');done&&done()}};
 st.anim=requestAnimationFrame(step)};
 const goHome=asleep=>{st.mode='home';walkTo(HOME,()=>{st.face=1;place();pose(asleep?'sleep':'sit');st.mode=asleep?'sleep':'idle'})};
-const target=()=>SPOTS.find(s=>!found.has(s.id));
-const showPaw=s=>{const cx=s.hit?s.hit[0]+s.hit[2]/2:596,cy=s.hit?s.hit[1]+10:330;paw.setAttribute('transform',`translate(${cx} ${cy})`);paw.setAttribute('opacity','.85');setTimeout(()=>paw.setAttribute('opacity','0'),6000)};
-const nudge=()=>{const s=target();if(!s||napping)return;st.mode='nudge';st.nudges++;pose('sit');
-setTimeout(()=>{if(reduce){st.face=s.stand>st.x?1:-1;place();showPaw(s);st.mode='idle';return}
-walkTo(s.stand,()=>{st.face=s.face;place();let n=0;const tapLoop=()=>{if(st.mode!=='nudge')return;pose(n%2?'sit':'tap');if(++n<7)setTimeout(tapLoop,380);else setTimeout(()=>goHome(false),900)};tapLoop()})},reduce?0:900)};
 const onStart=()=>mode_me()&&!document.querySelector('#startbar').hidden&&document.visibilityState==='visible';
 const mode_me=()=>document.body.classList.contains('me')&&!document.querySelector('#me').hidden;
 ['pointermove','pointerdown','keydown','touchstart','wheel'].forEach(ev=>addEventListener(ev,()=>{st.last=Date.now()},{passive:true}));
 setInterval(()=>{if(!onStart())return;const idle=Date.now()-st.last>45000;
 if(idle){if(st.mode==='idle'){pose('sleep');st.mode='sleep'}return}
 st.elapsed++;if(napping)return;
-if(st.mode==='sleep'&&st.elapsed>=st.nextNudge){count();hunt.hidden=false;pose('sit');st.mode='idle'}
-if(st.mode==='idle'&&st.elapsed>=st.nextNudge&&target()){if(st.nudges<3){nudge();st.nextNudge=st.elapsed+35}else{pose('sleep');st.mode='sleep';st.nextNudge=st.elapsed+90;st.nudges=0}}},1000);
-const petCat=()=>{st.last=Date.now();cancelAnimationFrame(st.anim);if(st.mode==='nudge'||st.mode==='home')st.mode='idle';pose('happy');meow();hunt.hidden=false;count();setTimeout(()=>{if(st.pose==='happy')pose(napping?'sleep':'sit');if(st.x!==HOME&&!napping)goHome(false)},1400)};
+if(st.mode==='sleep'&&st.elapsed>=st.wake){pose('sit');st.mode='idle';count()}},1000);
+const petCat=()=>{st.last=Date.now();cancelAnimationFrame(st.anim);if(st.mode==='home')st.mode='idle';pose('happy');meow();hunt.hidden=false;count();setTimeout(()=>{if(st.pose==='happy')pose(napping?'sleep':'sit');if(st.x!==HOME&&!napping)goHome(false)},1400)};
 cat.addEventListener('click',petCat);cat.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();petCat()}});
-let lastFocus=null;
-const celebrate=()=>{cancelAnimationFrame(st.anim);pose('happy');cat.classList.remove('hop');void cat.getBBox();if(!reduce)cat.classList.add('hop');meow();setTimeout(()=>{pose('sit');goHome(false)},1500)};
-const thumbs=()=>ART_ALL.map(a=>`<img src="art/${a[0]}-t.jpg" alt="${a[1]}">`).join('');
-const openGift=(s,again)=>{lastFocus=document.activeElement;const a=ART_ALL[s.art];const all=found.size===TOTAL;
-document.querySelector('#giftArt').innerHTML=all&&!again?`<div class="gall">${thumbs()}</div>`:`<img src="art/${a[0]}.jpg" alt="${a[1]}">`;
-document.querySelector('#giftT').textContent=all&&!again?'You and the cat found everything':again?'Still here':'You found a painting';
-document.querySelector('#giftP').textContent=all&&!again?'Things I made, found or loved. Thanks for looking around.':found.size+' of '+TOTAL+' treasures found.';
-gift.hidden=false;[document.querySelector('#me'),document.querySelector('.top')].forEach(e=>e.inert=true);document.querySelector('#giftClose').focus()};
-const closeGift=()=>{gift.hidden=true;[document.querySelector('#me'),document.querySelector('.top')].forEach(e=>e.inert=false);if(lastFocus&&lastFocus.focus)lastFocus.focus()};
-document.querySelector('#giftClose').addEventListener('click',closeGift);
-gift.addEventListener('click',e=>{if(e.target===gift)closeGift()});
-document.addEventListener('keydown',e=>{if(!gift.hidden){if(e.key==='Escape'){e.stopImmediatePropagation();closeGift()}if(e.key==='Tab'){e.preventDefault();document.querySelector('#giftClose').focus()}}},true);
-const findSpot=id=>{const s=SPOTS.find(x=>x.id===id);const again=found.has(id);if(!again){found.add(id);save();count();hunt.hidden=false;celebrate()}if(s.art!==undefined)openGift(s,again)};
-layer.addEventListener('click',e=>{const g=e.target.closest('.spot');if(g)findSpot(g.dataset.spot)});
-layer.addEventListener('keydown',e=>{const g=e.target.closest('.spot');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();findSpot(g.dataset.spot)}});
-addEventListener('hashchange',()=>{if(location.hash==='#off-trail'&&!found.has('x')){found.add('x');save();count();st.sound&&meow()}});
-if(location.hash==='#off-trail'&&!found.has('x')){found.add('x');save()}
 
 
 const pc=document.createElement('button');pc.className='pcat';pc.id='pcat';pc.hidden=true;pc.setAttribute('aria-label','Cat');
@@ -597,7 +560,7 @@ jumpRaf=requestAnimationFrame(frame)};
 const follow=()=>{const v=view();
 if(v==='page'){pc.hidden=false;if(napping){ps('sleep');where='page';return}
 if(where!=='page'){cat.style.visibility='hidden';const d=Math.min(300,innerWidth*.45);jump(d,d*.32,Math.round(380+d*.6))}else{jump(0,22,260)}
-where='page';st.last=Date.now();if(st.mode==='sleep'){st.mode='idle';st.elapsed=Math.max(st.elapsed,st.nextNudge)}hunt.hidden=false;count();return}
+where='page';st.last=Date.now();if(st.mode==='sleep'){st.mode='idle';st.elapsed=Math.max(st.elapsed,st.wake)}hunt.hidden=false;count();return}
 pc.hidden=true;
 if(v==='scene'){cat.style.visibility='';if(where==='page'){cancelAnimationFrame(st.anim);st.x=HOME;st.face=1;place();pose(napping?'sleep':'happy');if(!napping){cat.classList.remove('hop');void cat.getBBox();if(!reduce)cat.classList.add('hop');setTimeout(()=>{if(st.pose==='happy')pose('sit')},900);st.mode='idle'}}}
 where=v};
